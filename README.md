@@ -45,6 +45,7 @@ This repository is the definitive resource for **Autonomous AI Agents** capable 
 | **[HyperWrite](https://www.hyperwriteai.com/)** | ~$12.5M | Premium: $19.99/mo <br> Ultra: $44.99/mo | **250 AI messages / month** | Learns writing style and adapts via custom "Personas." |
 | **[AgentGPT](https://agentgpt.reworkd.ai/)** | ~$9M | Pro: $40/mo | **5 agents / day** | Recursive task spawning and iterative sub-goal refinement. |
 | **[Skyvern](https://skyvern.com/)** | ~$2.7M | Hobby: $29/mo <br> Pro: $149/mo | **1,000 credits / month** | Self-optimizes browser workflows to handle UI changes. |
+| [ReMynd](https://remyndai.com) | - | Freemium | Freemium | Local photographic memory for your Mac and your AI agents. |
 
 ***
 
